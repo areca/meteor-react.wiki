@@ -10,3 +10,5 @@ Steps:
 * Add npm package react-mounter (npm install --save react-mounter) (For layout)
 * Add npm package react-dom (npm install --save react-dom)
 * Add meteortoys:allthings
+* Add ultimatejs:tracker-react@=1.0.0
+* Organize with sub components
