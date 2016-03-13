@@ -6,5 +6,7 @@ Steps:
 * Create packages.json (npm init)
 * Add react npm package (npm install --save react)
 * Create <App/> component
-* 
+* Add kadira:flow-router
+* Add npm package react-mounter (npm install --save react-mounter) (For layout)
+* Add npm package react-dom (npm install --save react-dom)
 
