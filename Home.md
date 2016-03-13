@@ -12,3 +12,6 @@ Steps:
 * Add meteortoys:allthings
 * Add ultimatejs:tracker-react@=1.0.0
 * Organize with sub components
+* Add stolinski:stylus-multi, styling and organizing project folder structure
+* Loop over data
+* 
