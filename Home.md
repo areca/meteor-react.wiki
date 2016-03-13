@@ -9,4 +9,4 @@ Steps:
 * Add kadira:flow-router
 * Add npm package react-mounter (npm install --save react-mounter) (For layout)
 * Add npm package react-dom (npm install --save react-dom)
-
+* Add meteortoys:allthings
