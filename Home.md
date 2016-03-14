@@ -18,3 +18,4 @@ Steps:
 * Remove autopublish package and add publish & subscribe
 * Add update & remove methods
 * Add user accounts and adjust permissions
+* Conditionals in jsx
