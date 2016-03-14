@@ -14,4 +14,6 @@ Steps:
 * Organize with sub components
 * Add stolinski:stylus-multi, styling and organizing project folder structure
 * Loop over data
+* Remove insecure package and add methods for insert
+* Remove autopublish package and add publish & subscribe
 * 
