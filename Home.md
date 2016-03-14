@@ -16,4 +16,5 @@ Steps:
 * Loop over data
 * Remove insecure package and add methods for insert
 * Remove autopublish package and add publish & subscribe
-* 
+* Add update & remove methods
+* Add user accounts and adjust permissions
