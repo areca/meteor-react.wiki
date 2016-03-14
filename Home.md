@@ -19,3 +19,5 @@ Steps:
 * Add update & remove methods
 * Add user accounts and adjust permissions
 * Conditionals in jsx
+* Creating 2nd Route and Meteor Session variables
+* Parameter based rules
