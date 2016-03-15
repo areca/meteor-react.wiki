@@ -26,3 +26,5 @@ Steps:
 * npm install --save react-addons-css-transition-group
 * Change package kadira: flow-router to kadira:flow-router-ssr
 * Rename folder 'client' to 'app' (Becase components will be rendered server side)
+* npm install --save react-router
+* Replace FlowRouter with ReactRouter
