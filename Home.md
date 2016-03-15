@@ -23,3 +23,4 @@ Steps:
 * Parameter based rules
 * Add settings.json file
 * Secure your methods (add check package)
+* npm install --save react-addons-css-transition-group
