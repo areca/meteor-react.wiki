@@ -21,3 +21,4 @@ Steps:
 * Conditionals in jsx
 * Creating 2nd Route and Meteor Session variables
 * Parameter based rules
+* Add settings.json file
