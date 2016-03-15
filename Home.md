@@ -22,3 +22,4 @@ Steps:
 * Creating 2nd Route and Meteor Session variables
 * Parameter based rules
 * Add settings.json file
+* Secure your methods (add check package)
